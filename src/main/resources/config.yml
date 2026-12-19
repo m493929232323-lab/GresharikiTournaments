@@ -1,0 +1,19 @@
+tournament:
+  duration-minutes: 10
+  interval-minutes: 30
+  ores:
+    - COAL_ORE
+    - IRON_ORE
+    - COPPER_ORE
+    - LAPIS_ORE
+    - GOLD_ORE
+    - DIAMOND_ORE
+    - REDSTONE_ORE
+    - EMERALD_ORE
+  reward-1: 150000
+  reward-2: 100000
+  reward-3: 50000
+  # Если указать число (например, -16), считаться будет только руда,
+  # наломанная НЕ выше этого Y — защита от запасов из сундуков.
+  # Оставь -1000, чтобы считать всю руду.
+  count-only-below-y: -1000
